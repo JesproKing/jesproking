@@ -1,19 +1,19 @@
 @import url(https://netdna.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.css);
 
 :root {
-    --bg: #e4e4e4;
-    --bg-soft: #c3cbd7;
-    --panel: #c0cde5;
-    --panel-light: #d0dcf3;
+    --bg: #1e1e1e;
+    --bg-soft: #26344a;
+    --panel: #1a2842;
+    --panel-light: #2a3d60;
 
-    --text: #0d0d0d;
-    --text-muted: #34363a;
+    --text: #e9e9e9;
+    --text-muted: #a2a8b5;
 
     --light_blue: #3ad4ffcc;
     --light_blue_dark: #268aa5cc;
 
     --border: rgba(255, 255, 255, 0.09);
-    --border-bright: rgba(168, 255, 96, 0.28);
+    --border-bright: rgba(96, 109, 255, 0.28);
 
     --container: 1180px;
     --radius: 8px;
@@ -36,18 +36,13 @@ body {
     min-height: 100vh;
 
     background:
-        radial-gradient(
-            circle at 80% 10%,
-            rgba(168, 255, 96, 0.055),
-            transparent 30%
-        ),
         var(--bg);
 
     color: var(--text);
 
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "pixel";
 
-    line-height: 1.6;
+    line-height: 1.;
 
     overflow-x: hidden;
 }
@@ -83,12 +78,12 @@ button {
 
     background-image:
         linear-gradient(
-            rgba(255, 255, 255, 0.025) 1px,
+            rgba(1, 1, 1, 0.025) 1px,
             transparent 1px
         ),
         linear-gradient(
             90deg,
-            rgba(255, 255, 255, 0.025) 1px,
+            rgba(1, 1, 1, 0.025) 1px,
             transparent 1px
         );
 
@@ -127,7 +122,7 @@ button {
 
     z-index: 100;
 
-    background: rgba(58, 212, 255, 0.8);
+    background: rgba(25, 42, 66, 0.8);
 
     backdrop-filter: blur(18px);
 
@@ -147,8 +142,8 @@ button {
     align-items: center;
     gap: 10px;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 15px;
+    font-family: "pixel", monospace;
+    font-size: 48px;
     font-weight: 600;
 }
 
@@ -161,8 +156,8 @@ button {
     align-items: center;
     gap: 34px;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 13px;
+    font-family: "pixel", monospace;
+    font-size: 32px;
 }
 
 .nav-links a {
@@ -226,28 +221,14 @@ button {
     max-width: 720px;
 }
 
-.terminal-line {
-    display: flex;
-    gap: 10px;
-
-    margin-bottom: 20px;
-
-    color: var(--text-muted);
-
-    font-family: "JetBrains Mono", monospace;
-    font-size: 14px;
-}
-
 .prompt {
     color: var(--light_blue);
 }
 
 .hero h1 {
-    font-size: clamp(48px, 7vw, 88px);
+    font-size: clamp(32px, 7vw, 66px);
 
     line-height: 0.98;
-
-    letter-spacing: -0.055em;
 
     font-weight: 700;
 
@@ -263,9 +244,9 @@ button {
 
     color: var(--text-muted);
 
-    font-size: 18px;
+    font-size: 28px;
 
-    line-height: 1.8;
+    line-height: 0.8;
 
     margin-bottom: 38px;
 }
@@ -290,8 +271,8 @@ button {
 
     border-radius: 5px;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 13px;
+    font-family: "pixel", monospace;
+    font-size: 24px;
     font-weight: 600;
 
     transition:
@@ -310,7 +291,7 @@ button {
 }
 
 .button-primary:hover {
-    background: #bcff82;
+    background: #82b8ff;
 }
 
 .button-secondary {
@@ -321,113 +302,6 @@ button {
 .button-secondary:hover {
     border-color: var(--border-bright);
 }
-
-
-/* TERMINAL */
-
-.hero-terminal {
-    width: 100%;
-}
-
-.terminal-window {
-    border: 1px solid var(--border);
-
-    border-radius: 9px;
-
-    overflow: hidden;
-
-    background: #0a0c0f;
-
-    box-shadow:
-        0 30px 80px rgba(0, 0, 0, 0.45),
-        0 0 60px rgba(168, 255, 96, 0.035);
-}
-
-.terminal-bar {
-    height: 42px;
-
-    display: flex;
-    align-items: center;
-
-    padding: 0 15px;
-
-    background: #14171b;
-
-    border-bottom: 1px solid var(--border);
-}
-
-.terminal-dots {
-    display: flex;
-    gap: 6px;
-}
-
-.terminal-dots span {
-    width: 9px;
-    height: 9px;
-
-    border-radius: 50%;
-
-    background: #555;
-}
-
-.terminal-title {
-    margin-left: auto;
-    margin-right: auto;
-
-    transform: translateX(-23px);
-
-    color: #777e88;
-
-    font-family: "JetBrains Mono", monospace;
-    font-size: 11px;
-}
-
-.terminal-body {
-    min-height: 330px;
-
-    padding: 28px;
-
-    font-family: "JetBrains Mono", monospace;
-    font-size: 13px;
-
-    line-height: 2;
-}
-
-.terminal-green {
-    color: var(--light_blue);
-}
-
-.terminal-muted {
-    color: #565d66;
-}
-
-.cursor-line {
-    margin-top: 12px;
-}
-
-.cursor {
-    display: inline-block;
-
-    width: 8px;
-    height: 16px;
-
-    vertical-align: middle;
-
-    margin-left: 4px;
-
-    background: var(--light_blue);
-
-    animation: blink 1s infinite;
-}
-
-@keyframes blink {
-    50% {
-        opacity: 0;
-    }
-}
-
-
-/* SECTIONS */
 
 .section {
     padding: 130px 0;
@@ -450,17 +324,15 @@ button {
 
     color: var(--light_blue);
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 12px;
+    font-family: "pixel", monospace;
+    font-size: 24px;
     font-weight: 600;
 }
 
 .section-heading h2 {
     font-size: clamp(38px, 5vw, 62px);
 
-    line-height: 1;
-
-    letter-spacing: -0.045em;
+    line-height: 0.8;
 }
 
 .section-heading > p {
@@ -468,8 +340,8 @@ button {
 
     color: var(--text-muted);
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 12px;
+    font-family: "pixel", monospace;
+    font-size: 20px;
 
     text-align: right;
 }
@@ -491,11 +363,17 @@ button {
 .game-card {
     overflow: hidden;
 
-    background: var(--panel);
+    /* background: var(--panel);
 
     border: 1px solid var(--border);
 
-    border-radius: var(--radius);
+    border-radius: var(--radius); */
+    border-image: url("/images/website_border.png") round;
+    border-image-slice: calc(12 / 44 * 100%) calc(12 / 44 * 100%) fill;
+    border-image-width: 48px 48px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    padding: 24px;
 
     transition:
         transform 0.3s ease,
@@ -617,8 +495,8 @@ button {
 .image-overlay span {
     color: var(--light_blue);
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 11px;
+    font-family: "pixel", monospace;
+    font-size: 20px;
     font-weight: 700;
 }
 
@@ -635,7 +513,7 @@ button {
     background:
         radial-gradient(
             ellipse at 50% 50%,
-            rgba(168, 255, 96, 0.08),
+            rgba(96, 144, 255, 0.08),
             transparent 45%
         ),
         #08090b;
@@ -681,7 +559,7 @@ button {
 
     border-radius: 50%;
 
-    background: rgba(168, 255, 96, 0.08);
+    background: rgba(96, 167, 255, 0.08);
 
     filter: blur(25px);
 }
@@ -700,8 +578,8 @@ button {
 
     margin-bottom: 18px;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 10px;
+    font-family: "pixel", monospace;
+    font-size: 16px;
 }
 
 .game-number {
@@ -709,25 +587,25 @@ button {
 }
 
 .game-type {
-    color: #626873;
+    color: #80a6ee;
 }
 
 .game-info h3 {
     margin-bottom: 15px;
 
-    font-size: 29px;
+    font-family: "pixel";
+    font-size: 64px;
 
-    line-height: 1.08;
-
-    letter-spacing: -0.035em;
+    line-height: 0.8;
 }
 
 .game-info p {
     color: var(--text-muted);
 
-    font-size: 14px;
+    font-family: "pixel";
+    font-size: 24px;
 
-    line-height: 1.75;
+    line-height: 0.8;
 
     margin-bottom: 23px;
 }
@@ -748,10 +626,10 @@ button {
 
     border-radius: 3px;
 
-    color: #141821;
+    color: #6f8ed8;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 9px;
+    font-family: "pixel", monospace;
+    font-size: 16px;
 }
 
 .game-link {
@@ -761,8 +639,8 @@ button {
 
     color: var(--light_blue_dark);
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 11px;
+    font-family: "pixel", monospace;
+    font-size: 24px;
     font-weight: 700;
 }
 
@@ -798,17 +676,16 @@ button {
 
     margin-bottom: 22px;
 
-    font-size: 16px;
+    font-size: 28px;
 }
 
 .about-text .large-text {
     color: var(--text);
 
-    font-size: 28px;
+    font-family: "pixel";
+    font-size: 32px;
 
-    line-height: 1.45;
-
-    letter-spacing: -0.02em;
+    line-height: 0.8;
 }
 
 .skills {
@@ -824,8 +701,8 @@ button {
 
     color: var(--text);
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 12px;
+    font-family: "pixel", monospace;
+    font-size: 24px;
     font-weight: 600;
 }
 
@@ -843,10 +720,10 @@ button {
 
     border-radius: 4px;
 
-    color: #36383b;
+    color: #9ac2ff;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 10px;
+    font-family: "pixel", monospace;
+    font-size: 20px;
 }
 
 
@@ -869,7 +746,7 @@ button {
     background:
         radial-gradient(
             circle at center,
-            rgba(168, 255, 96, 0.065),
+            rgba(96, 154, 255, 0.065),
             transparent 40%
         );
 }
@@ -880,7 +757,7 @@ button {
 }
 
 .social-icon i {
-  color: rgb(23, 23, 23);
+  color: rgb(255, 255, 255);
 }
 
 .closing-content {
@@ -897,9 +774,7 @@ button {
 
     font-size: clamp(42px, 6vw, 72px);
 
-    line-height: 1;
-
-    letter-spacing: -0.055em;
+    line-height: 0.8;
 }
 
 .contact-content h2 span {
@@ -910,6 +785,7 @@ button {
     margin-bottom: 30px;
 
     color: var(--text-muted);
+    font-size: 24px;
 }
 
 
@@ -920,9 +796,7 @@ button {
 
     font-size: clamp(42px, 6vw, 72px);
 
-    line-height: 1;
-
-    letter-spacing: -0.055em;
+    line-height: 0.8;
 }
 
 .closing-content h2 span {
@@ -933,6 +807,7 @@ button {
     margin-bottom: 30px;
 
     color: var(--text-muted);
+    font-size: 24px;
 }
 
 
@@ -943,8 +818,8 @@ button {
 
     color: #686e77;
 
-    font-family: "JetBrains Mono", monospace;
-    font-size: 10px;
+    font-family: "pixel", monospace;
+    font-size: 20px;
 }
 
 .footer-inner {
@@ -1005,6 +880,10 @@ button {
 
 
 /* RESPONSIVE */
+@font-face {
+  font-family: pixel; /* set name */
+  src: url("/fonts/Pixellettersfull-BnJ5.ttf"); /* url of the font */
+}
 
 @media (max-width: 900px) {
 
@@ -1106,7 +985,7 @@ button {
     }
 
     .hero h1 {
-        font-size: clamp(43px, 13vw, 65px);
+        font-size: clamp(32px, 13vw, 48px);
     }
 
     .hero-description {
@@ -1115,14 +994,6 @@ button {
 
     .hero-actions {
         flex-wrap: wrap;
-    }
-
-    .terminal-body {
-        min-height: 270px;
-
-        padding: 20px;
-
-        font-size: 11px;
     }
 
     .section {
