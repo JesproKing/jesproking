@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is JesproKing, indie gane dev and ICT student.
+### My name is JesproKing, indie gane dev and ICT student.
 I'm currently working on a bigger version of 'Splotions and making a lighting system for the game using Radiance Cascades.
 <!--
 **JesproKing/jesproking** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
