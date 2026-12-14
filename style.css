@@ -368,7 +368,7 @@ button {
     border: 1px solid var(--border);
 
     border-radius: var(--radius); */
-    border-image: url("/images/website_border.png") round;
+    border-image: url("images/website_border.png") round;
     border-image-slice: calc(12 / 44 * 100%) calc(12 / 44 * 100%) fill;
     border-image-width: 48px 48px;
     image-rendering: pixelated;
@@ -499,15 +499,6 @@ button {
     font-size: 20px;
     font-weight: 700;
 }
-
-
-/*
-    Shadow Sneak fallback image treatment.
-
-    The actual itch.io game page is linked above.
-    Replace this block with the Shadow Sneak itch.io
-    screenshot URL once you have the image URL.
-*/
 
 .shadow-placeholder {
     background:
@@ -882,7 +873,7 @@ button {
 /* RESPONSIVE */
 @font-face {
   font-family: pixel; /* set name */
-  src: url("/fonts/Pixellettersfull-BnJ5.ttf"); /* url of the font */
+  src: url("fonts/Pixellettersfull-BnJ5.ttf"); /* url of the font */
 }
 
 @media (max-width: 900px) {
